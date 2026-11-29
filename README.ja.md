@@ -42,7 +42,7 @@ pnpm install
 pnpm build            # 単体バイナリ dist/gv を作る
 ```
 
-`dist/gv` を PATH の通った場所へ置きます。
+`dist/gv` を PATH の通ったディレクトリへ置きます。たとえば次のようにします。
 
 ```sh
 install -m 755 dist/gv ~/.local/bin/gv
@@ -91,12 +91,12 @@ gv Lapius7 repos --sort stars
 |---|---|
 | GitHub | 対応 |
 | GitLab（gitlab.com と任意のホスト、入れ子グループ） | 対応 |
-| Codeberg / Gitea / Forgejo | 対応（contributors は非対応、star 履歴は日時なし） |
+| Codeberg / Gitea / Forgejo | 対応（contributors は非対応。star の履歴に日時は付きません） |
 | Bitbucket | 未対応 |
 
 ## トークンとレート制限
 
-トークンが無くても動きますが、未認証では API の回数制限が厳しくなります。gv は次の順でトークンを探します。
+トークンが無くても動きますが、未認証では API のレート制限が厳しくなります。gv は次の順でトークンを探します。
 
 - GitHub: `GITHUB_TOKEN` → `GH_TOKEN` → `gh auth token`
 - GitLab: `GITLAB_TOKEN`
