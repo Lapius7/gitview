@@ -65,14 +65,14 @@ gv owner/repo tree --depth 2
 gv Lapius7 repos --sort stars
 ```
 
-ホストを省略した場合は GitHub として扱います。未知のホストは API で種類を判定し、`--site gitlab` のように指定もできます。
+ホストを省略すると GitHub として扱います。未知のホストは API で種類を判定します。`--site gitlab` のように、種類を指定することもできます。
 
 <details>
 <summary>サブコマンドとオプション</summary>
 
 リポジトリ向け: `stars` `forks` `issues` `prs` `commits` `releases` `languages` `contributors` `readme` `tree` `branches` `tags`
 
-ユーザー向け: `repos` `stars`（star したリポジトリ） `followers` `following` など。全一覧は `gv --help` を見てください。
+ユーザー向け: `repos` `stars`（star したリポジトリ） `followers` `following` など。一覧は `gv --help` で確認できます。
 
 | オプション | 内容 |
 |---|---|
@@ -96,7 +96,7 @@ gv Lapius7 repos --sort stars
 
 ## トークンとレート制限
 
-トークンが無くても動きますが、未認証は API の回数制限が厳しくなります。次の順でトークンを探します。
+トークンが無くても動きますが、未認証では API の回数制限が厳しくなります。gv は次の順でトークンを探します。
 
 - GitHub: `GITHUB_TOKEN` → `GH_TOKEN` → `gh auth token`
 - GitLab: `GITLAB_TOKEN`
