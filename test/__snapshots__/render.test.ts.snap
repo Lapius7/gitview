@@ -1,0 +1,155 @@
+// Bun Snapshot v1, https://bun.sh/docs/test/snapshots
+
+exports[`ビュー(スナップショット) repo 1`] = `
+"╭─ acme/widget ────────────────────────────────────────────────────────────────╮
+│ A small widget toolkit for building terminal dashboards quickly.             │
+│                                                                              │
+│ ★ 1.2k stars   ⑂ 56 forks   ◉ 12 watching                                    │
+│ ● 8 open issues   ⇄ 7 open PRs                                               │
+│                                                                              │
+│ ████████████████████████████████████████████████████████████████████████████ │
+│ ● TypeScript 80.0%   ● CSS 15.0%   ● Shell 5.0%                              │
+│                                                                              │
+│ License  MIT                           Branch   main                         │
+│ Created  2024-03-01 (3y ago)           Pushed   2d ago                       │
+│ Size     2.0 MB                        Commits  321                          │
+│ People   5 contributors                Release  v1.0.0 (29d ago)             │
+│                                                                              │
+│ #cli #terminal                                                               │
+│                                                                              │
+│ Home  https://widget.example.com                                             │
+│ URL   https://github.com/acme/widget                                         │
+╰───────────────────────────────────────────────────────────────── github.com ─╯"
+`;
+
+exports[`ビュー(スナップショット) repo 幅 50 1`] = `
+"╭─ acme/widget ──────────────────────────────────╮
+│ A small widget toolkit for building terminal   │
+│ dashboards quickly.                            │
+│                                                │
+│ ★ 1.2k stars   ⑂ 56 forks   ◉ 12 watching      │
+│ ● 8 open issues   ⇄ 7 open PRs                 │
+│                                                │
+│ ██████████████████████████████████████████████ │
+│ ● TypeScript 80.0%   ● CSS 15.0%               │
+│ ● Shell 5.0%                                   │
+│                                                │
+│ License  MIT                                   │
+│ Branch   main                                  │
+│ Created  2024-03-01 (3y ago)                   │
+│ Pushed   2d ago                                │
+│ Size     2.0 MB                                │
+│ Commits  321                                   │
+│ People   5 contributors                        │
+│ Release  v1.0.0 (29d ago)                      │
+│                                                │
+│ #cli #terminal                                 │
+│                                                │
+│ Home  https://widget.example.com               │
+│ URL   https://github.com/acme/widget           │
+╰─────────────────────────────────── github.com ─╯"
+`;
+
+exports[`ビュー(スナップショット) user 1`] = `
+"╭─ acme-dev ───────────────────────────────────────────────────────────────────╮
+│ Acme Dev @acme-dev                                                           │
+│ 日本語のプロフィール文もここに入ります。Building tools.                      │
+│                                                                              │
+│ ♥ 2.5k followers   → 7 following   ▣ 42 repos                                │
+│                                                                              │
+│ Company   Acme                         Location  Tokyo                       │
+│ Web       https://acme.example.com     Joined    2020-05-01 (7y ago)         │
+│                                                                              │
+│ 53 contributions in the last year                                            │
+│ ·▒█░                                                                         │
+│ ░▓·▒                                                                         │
+│ ▒█░▓                                                                         │
+│ ▓·▒█                                                                         │
+│ █░▓·                                                                         │
+│ ·▒█░                                                                         │
+│ ░▓·▒                                                                         │
+│                                                                              │
+│ ── Popular repositories ──────────────────────────────────────────────────── │
+│ REPOSITORY              LANG      ★   ⑂                                      │
+│ acme-dev/alpha          ● Go    900  30                                      │
+│ acme-dev/beta archived  ● Rust   12   1                                      │
+│                                                                              │
+│ URL   https://github.com/acme-dev                                            │
+╰───────────────────────────────────────────────────────────────── github.com ─╯"
+`;
+
+exports[`ビュー(スナップショット) user(org・貢献なし) 1`] = `
+"╭─ acme-dev ───────────────────────────────────────────────────────────────────╮
+│ Acme Dev @acme-dev                                                           │
+│ organization / group                                                         │
+│ 日本語のプロフィール文もここに入ります。Building tools.                      │
+│                                                                              │
+│ → 7 following   ▣ 42 repos                                                   │
+│                                                                              │
+│ Company   Acme                         Location  Tokyo                       │
+│ Web       https://acme.example.com     Joined    2020-05-01 (7y ago)         │
+│                                                                              │
+│ ── Popular repositories ──────────────────────────────────────────────────── │
+│ REPOSITORY              LANG      ★   ⑂                                      │
+│ acme-dev/alpha          ● Go    900  30                                      │
+│ acme-dev/beta archived  ● Rust   12   1                                      │
+│                                                                              │
+│ URL   https://github.com/acme-dev                                            │
+╰───────────────────────────────────────────────────────────────── github.com ─╯"
+`;
+
+exports[`ビュー(スナップショット) stars 1`] = `
+"── Stars of acme/widget ────────────────────────────────────────────────────────
+
+★ 300 stars (300)
+
+growth  ▁▁▂▂▂▃▃▃▃▄▄▄▅▅▅▆▆▆▆▇▇▇██████████████████████████████████████
+rate    ███████████████████████▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+        2025-01-01                                        2026-11-29
+(estimated from 4 samples)
+avg 33.4 stars / month
+
+── Recent stargazers ───────────────────────────────────────────────────────────
+USER      WHEN
+alice   2d ago
+bob    10d ago"
+`;
+
+exports[`ビュー(スナップショット) languages / contributors / releases 1`] = `
+"── Languages ───────────────────────────────────────────────────────────────────
+
+████████████████████████████████████████████████████████████████████████████████
+
+● TypeScript  ████████████████████████░░░░░░   80.0%
+● CSS         █████░░░░░░░░░░░░░░░░░░░░░░░░░   15.0%
+● Shell       ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░    5.0%
+── Contributors (2) ────────────────────────────────────────────────────────────
+alice  ██████████████████████████████     120
+bob    █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░       3
+── Releases (1) ────────────────────────────────────────────────────────────────
+TAG     NAME   DATE            AGE
+v1.0.0  First  2026-11-01  29d ago"
+`;
+
+exports[`ビュー(スナップショット) issues / commits / tree 1`] = `
+"── Issues (1) ──────────────────────────────────────────────────────────────────
+  #  STATE  TITLE                 AUTHOR  CMT  UPDATED
+#12  open   Crash on start [bug]  alice    ✎3   2d ago
+── Commits (1) ─────────────────────────────────────────────────────────────────
+SHA      MESSAGE    AUTHOR    WHEN
+abcdef1  Fix thing  bob     2h ago
+/
+├─ src/ (2 files)
+└─ README.md  1 KB"
+`;
+
+exports[`ビュー(スナップショット) markdown 1`] = `
+"Title
+─────
+
+bold and code
+
+• item one
+
+  raw"
+`;
